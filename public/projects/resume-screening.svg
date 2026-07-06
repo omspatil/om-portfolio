@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#332b22"/>
+      <stop offset="100%" stop-color="#1a1610"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bgR)"/>
+  <g transform="translate(110,28)">
+    <rect width="120" height="160" rx="8" fill="#0a0a0c" stroke="#7C6AF7" stroke-width="1.5" opacity="0.9"/>
+    <circle cx="60" cy="38" r="16" fill="#7C6AF7" opacity="0.7"/>
+    <rect x="28" y="62" width="64" height="6" rx="3" fill="#8a8a92" opacity="0.5"/>
+    <rect x="20" y="84" width="80" height="4" rx="2" fill="#8a8a92" opacity="0.35"/>
+    <rect x="20" y="96" width="80" height="4" rx="2" fill="#8a8a92" opacity="0.35"/>
+    <rect x="20" y="108" width="56" height="4" rx="2" fill="#8a8a92" opacity="0.35"/>
+    <rect x="20" y="128" width="80" height="4" rx="2" fill="#8a8a92" opacity="0.25"/>
+    <rect x="20" y="140" width="80" height="4" rx="2" fill="#8a8a92" opacity="0.25"/>
+  </g>
+  <line x1="40" y1="50" x2="360" y2="50" stroke="#5EEAD4" stroke-width="2" opacity="0.7">
+    <animate attributeName="y1" values="20;200;20" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="20;200;20" dur="3.2s" repeatCount="indefinite"/>
+  </line>
+  <text x="20" y="225" font-family="JetBrains Mono, monospace" font-size="13" fill="#8a8a92">match-score: 0.91</text>
+</svg>

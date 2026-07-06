@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; cursor: none; }
+body { background: #111110; cursor: none; }
+
+/* custom cursor */
+#cursor {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.08s ease, width 0.2s ease, height 0.2s ease, opacity 0.2s ease;
+  mix-blend-mode: difference;
+}
+#cursor.hovering {
+  width: 36px; height: 36px;
+  opacity: 0.85;
+}
+
+a, button { cursor: none; }
+
+::selection { background: #fff; color: #111110; }
